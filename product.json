@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "name": "White Sneakers",
+    "price": 75,
+    "category": "Shoes",
+    "color": "White",
+    "image": "white sneaker.webp",
+    "description": "Comfortable everyday white sneakers."
+  },
+  {
+    "id": 2,
+    "name": "Black Handbag",
+    "price": 120,
+    "category": "Bags",
+    "color": "Black",
+    "image": "balck handbag.webp",
+    "description": "Stylish and spacious black handbag."
+  },
+  {
+    "id": 3,
+    "name": "Red Dress",
+    "price": 200,
+    "category": "Clothing",
+    "color": "Red",
+    "image": "red dress.webp",
+    "description": "Perfect red dress for special occasions."
+  },
+  {
+    "id": 4,
+    "name": "Blue Jeans",
+    "price": 90,
+    "category": "Clothing",
+    "color": "Blue",
+    "image": "blue jeans.jpeg",
+    "description": "Classic blue jeans for daily wear."
+  },
+  {
+    "id": 5,
+    "name": "Black Men's Shoes",
+    "price": 150,
+    "category": "Shoes",
+    "color": "Black",
+    "image": "black shoes.webp",
+    "description": "Elegant office shoes for men."
+},
+ {
+    "id": 6,
+    "name": "Black Women's Skirt",
+    "price": 150,
+    "category": "Skirts",
+    "color": "Black",
+    "image": "black mini skirt.webp",
+    "description": "Lipsy Black Faux Leather Ruched Mini Skirt"
+},
+ {
+    "id": 7,
+    "name": "Scribble Socks",
+    "price": 30,
+    "category": "Clothing",
+    "color": "Pink",
+    "image": "k64075.webp",
+    "description": "These soft, fluffy, and cozy socks feel just like a hug for your feet"
+},
+ {
+    "id": 8,
+    "name": "Baseball Cap",
+    "price": 20,
+    "category": "Clothing",
+    "color": "Blue",
+    "image": "baseball.webp",
+    "description": "Playful person's cap for you."
+},
+ {
+    "id": 9,
+    "name": "White T-shirt",
+    "price": 500,
+    "category": "Clothing",
+    "color": "White",
+    "image": "tshirt.jpg",
+    "description": "Classic Aesthetic Print White Tshirt"
+},
+ {
+    "id": 10,
+    "name": "Rouge Stiletto",
+    "price": 700,
+    "category": "Shoes",
+    "color": "Red",
+    "image": "stiletto.jpg",
+    "description": "Rouge-Red stiletto, very beautiful"
+},
+ {
+    "id": 11,
+    "name": "Summer dress",
+    "price": 300,
+    "category": "Clothing",
+    "color": "Yellow",
+    "image": "summer.avif",
+    "description": "Shirexll Summer Dress Fashion Women Summer Casual dress"
+},
+ {
+    "id": 12,
+    "name": "Bucket Hat",
+    "price": 100,
+    "category": "Clothing",
+    "color": "Purple",
+    "image": "bucket-hat.jpg",
+    "description": "The Rylee Bucket Hat is your new go-everywhere, wear-with-everything favorite"
+}
+, {
+    "id": 13,
+    "name": "Bucket Bag",
+    "price": 50,
+    "category": "Bags",
+    "color": "Brown",
+    "image": "bucket-bag.webp",
+    "description": "Our Bucket Bag is handcrafted and constructed with the highest quality "
+},
+{
+    "id": 14,
+    "name": "Sweety Scarf",
+    "price": 10,
+    "category": "Clothing",
+    "color": "Yellow",
+    "image": "scarf.jpg",
+    "description": "Winter Scarf for Women Cold Weather, Warm Wool Scarves."
+},
+ {
+    "id": 15,
+    "name": "Fleece Trouser",
+    "price": 100,
+    "category": "Clothing",
+    "color": "Grey",
+    "image": "trouser.webp",
+    "description": "Stay cozy and stylish in our Grey Men's Fleece Trouser."
+},
+ {
+    "id": 16,
+    "name": "Coat for men",
+    "price": 600,
+    "category": "Clothing",
+    "color": "Grey",
+    "image": "coat.webp",
+    "description": "All of our garments are custom made to fit. "
+},
+ {
+    "id": 17,
+    "name": "Long Black Gloves ",
+    "price":300,
+    "category": "Clothing",
+    "color": "Black",
+    "image": "glove.jpg",
+    "description": "Featuring V neckline with details including opera gloves"
+}, 
+{
+    "id": 18,
+    "name": "Classic Tote Bag",
+    "price": 90,
+    "category": "Bags",
+    "color": "Light Brown",
+    "image": "TpteBag.webp",
+    "description": "You're planning a beach picnic or making a grocery run, this canvas tote bag is the ideal"
+},
+ {
+    "id": 19,
+    "name": "Mini Lady Dior Bag",
+    "price": 400,
+    "category": "Bags",
+    "color": "Light Blue",
+    "image": "mini lady.webp",
+    "description": "The Lady Dior bag epitomizes the House's vision of elegance and beauty."
+},
+ {
+    "id": 20,
+    "name": "Tailored Fit White Stretch Shirt",
+    "price": 300,
+    "category": "Clothing",
+    "color": "White",
+    "image": "shirt.webp",
+    "description": "Invest in your basics for easy dressing throughout the week."
+}
+]

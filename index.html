@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Women&men clothes</title>
+    <link rel="icon" type="image/x-icon" href="bee-logo-1.jpg">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+
+</head>
+
+<body>
+    <nav class="navbar">
+        <h1>B E A M A R T</h1>
+        <div class="search-box">
+            <input type="search" placeholder="Search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+        <a href="/new in">New in</a>
+        <a href="/sale">Sale</a>
+        <a href="/categories">Categories</a>
+        <div class="icon">
+            <i class="fa-solid fa-user"></i>
+            <i class="fa-solid fa-cart-plus"></i>
+            <i class="fa-regular fa-heart"></i>
+            <i class="fa-solid fa-globe"></i>
+        </div>
+
+        </div>
+    </nav>
+    <h3>Products</h3>
+    <div class="filters">
+        <select id="categoryFilter">
+            <option value="">Category</option>
+            <option value="Shoes">Shoes</option>
+            <option value="Clothing">Clothing</option>
+            <option value="Bags">Bags</option>
+        </select>
+
+        <select id="colorFilter">
+            <option value="">Color</option>
+            <option value="White">White</option>
+            <option value="Black">Black</option>
+            <option value="Red">Red</option>
+            <option value="Blue">Blue</option>
+        </select>
+    </div>
+
+    <div id="products" class="product-list"></div>
+
+    <!-- Detail Modal -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span id="closeModal">&times;</span>
+            <img id="modalImage" src="" alt="">
+            <h2 id="modalName"></h2>
+            <p id="modalDesc"></p>
+            <p><b>Price:</b> <span id="modalPrice"></span> USD</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
